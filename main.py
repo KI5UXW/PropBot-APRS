@@ -6,8 +6,8 @@ import importlib
 import os
 
 # APRS login details
-CALLSIGN = "NOCALL"
-PASSCODE = "123456"  # Your passcode here
+CALLSIGN = "W5AC"
+PASSCODE = "26004"  # Your passcode here
 
 # APRS server settings
 SERVER = "rotate.aprs2.net"
