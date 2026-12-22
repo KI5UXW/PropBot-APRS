@@ -1,3 +1,9 @@
+# PropBot-APRS
+
+This repository is adapted from Sarah Rose's APRSbot and aims to provide field operators with useful HF propagation data. 
+
+readme.md below from the Sarah Rose's APRSbot.
+
 # APRS Example Bot
 
 This repository contains an example APRS (Automatic Packet Reporting System) bot that demonstrates how to create and customize your own APRS bot. The bot connects to the APRS-IS network, handles incoming messages, and responds to commands with predefined messages. 
